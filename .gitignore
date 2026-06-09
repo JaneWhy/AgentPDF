@@ -8,3 +8,10 @@ wheels/
 .spec-workflow/
 # Virtual environments
 .venv
+venv/
+env/
+# IDE
+.vscode/
+.idea/
+#系统文件
+.DS_Store
